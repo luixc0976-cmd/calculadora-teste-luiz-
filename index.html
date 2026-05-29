@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora Teste Luiz</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="caixa">
+
+    <h1>Calculadora Teste Luiz</h1>
+
+    <input type="number" id="n1" placeholder="Digite o primeiro número">
+
+    <input type="number" id="n2" placeholder="Digite o segundo número">
+
+    <div class="botoes">
+      <button onclick="calcular('+')">+</button>
+      <button onclick="calcular('-')">-</button>
+      <button onclick="calcular('*')">×</button>
+      <button onclick="calcular('/')">÷</button>
+    </div>
+
+    <h2 id="resultado">Resultado:</h2>
+
+    <p id="mensagem"></p>
+
+  </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
